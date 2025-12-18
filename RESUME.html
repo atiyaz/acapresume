@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MY RESUME</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: green;
+            margin: 0;
+            padding: 20px;
+            color: #333;
+        }
+        .container {
+            max-width: 900px;
+            margin: auto;
+            background: white;
+            padding: 30px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+            border-radius: 10px;
+        }
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 20px;
+        }
+        #widgets {
+            text-align: right;
+            background: #ecf0f1;
+            padding: 10px;
+            border-radius: 8px;
+            font-weight: bold;
+        }
+        .profile-img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid #3498db;
+        }
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 10px;
+            margin-top: 20px;
+        }
+        .gallery img {
+            width: 100%;
+            border-radius: 5px;
+            transition: transform 0.3s;
+        }
+        .gallery img:hover {
+            transform: scale(1.05);
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+        table, th, td {
+            border: 1px solid #ddd;
+        }
+        th, td {
+            padding: 12px;
+            text-align: left;
+        }
+        th {
+            background-color: blue;
+            color: white;
+        }
+        .music-player {
+            margin-top: 20px;
+            background: #eee;
+            padding: 15px;
+            border-radius: 5px;
+        }
+        a {
+            color: #3498db;
+            text-decoration: none;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <div>
+            <h1>MUHAMMAD DANISH ASYRAF BIN SUPRAN</h1>
+            <p></p>
+            <nav>
+                <a href="#experience">Experience</a> | 
+                <a href="#skills">Skills</a> | 
+                <a href="#portfolio">Portfolio</a>
+            </nav>
+        </div>
+        <div id="widgets">
+            <div id="date"></div>
+            <div id="clock">00:00:00</div>
+        </div>
+    </header>
+
+    <section>
+        <h3>About Me</h3>
+        <img src="danish.jpeg" alt="Profile Picture" class="profile-img">
+        <p>I am an UiTM student that play game </p>
+        
+        <div class="music-player">
+            <label><strong>Favourite Music:</strong></label><br>
+            <audio controls>
+                <source src="music.mp3" type="audio/mpeg">
+                Your browser does not support the audio element.
+            </audio>
+        </div>
+    </section>
+
+ <section id="portfolio">
+        <h3>Family Gallery Gallery</h3>
+        <div class="gallery">
+            <img src="awek.jpeg" alt="Project 1">
+            <img src="fam.jpeg" alt="Project 2">
+            <img src="along.jpeg" alt="Project 3">
+            <img src="cat.jpeg" alt="Project 4">
+        </div>
+    </section>
+
+	<section id="introduction" style="margin-top: 30px;">
+    <h3>Favourite Movie</h3>
+    <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; border-radius: 10px; border: 2px solid #3498db;">
+        <iframe 
+            style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;" 
+            src="video.mp4" type="video/mp4">
+            title="Video Resume" 
+            frameborder="0" 
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+            allowfullscreen>
+        </iframe>
+    </div>
+</section>
+	
+<section id="location" style="margin-top: 30px;">
+    <h3>Home Location</h3>
+    <div style="width: 100%; overflow: hidden; border-radius: 10px; border: 2px solid #3498db;">
+        <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3988.360408044056!2d103.7546572566216!3d1.548959260583266!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31da6dde66cac37b%3A0x3462e28f0a63c0f8!2s33%2C%20Jalan%20Rumbia%2052%2C%20Taman%20Daya%2C%2081100%20Johor%20Bahru%2C%20Johor%20Darul%20Ta&#39;zim!5e0!3m2!1sen!2smy!4v1766050278891!5m2!1sen!2smy" width="900" height="550" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>      
+    </div>
+    <p><small><i>Visit my office for a coffee and a chat about tech!</i></small></p>
+</section>
+
+
+    <section id="experience">
+        <h3>Life History</h3>
+        <table>
+            <tr>
+                <th>Year</th>
+                <th>School</th>
+                <th>Achivement</th>
+            </tr>
+            <tr>
+                <td>2022 - Present</td>
+                <td>UiTM Segamat</td>
+                <td>NPC Student</td>
+            </tr>
+            <tr>
+                <td>2018 - 2023</td>
+                <td>Madrasah Al-Attas Al-Arabiah Johor</td>
+                <td>Hoki Player</td>
+            </tr>
+        </table>
+    </section>
+
+    <section id="skills">
+        <h3>Skills</h3>
+        <ul>
+            <li>HTML5 / CSS3 / </li>
+            <li>Speak Arabic</li>
+            <li>Speak German</li>
+            <li>Graphic Design</li>
+        </ul>
+    </section>
+
+    <section>
+        <h3>My 2026 Goals</h3>
+        <ol>
+            <li>Complete PHD</li>
+            <li>Open Tech Company</li>
+            <li>Achive Modern Technology</li>
+        </ol>
+    </section>
+
+<section id="links" style="margin-top: 30px; background-color: #f9f9f9; padding: 20px; border-radius: 10px;">
+    <h3>Social Network</h3>
+    <p>Explore social presence across the web:</p>
+    <ul style="list-style-type: none; padding: 0;">
+        <li style="margin-bottom: 10px;">
+            <strong>Instagram:</strong> <a href="https://www.instagram.com/" target="_blank">Instagram.com/pakmansor</a> — <i>Check out my latest reel and videos.</i>
+        </li>
+        <li style="margin-bottom: 10px;">
+            <strong>TikTok:</strong> <a href="https://www.tiktok.com/en/" target="_blank">TikTok.com/in/tiyaz</a> — <i>View my full professional network and endorsements.</i>
+        </li>
+        
+    </ul>
+</section>
+
+    <footer style="margin-top: 30px; text-align: center;">
+        <hr>
+        <p>Connect with me: <a href="https://mail.google.com/mail/u/2/#inbox">Email Me</a> | <a href="danishsupran@gmail.com" target="_blank">Gmail</a></p>
+    </footer>
+</div>
+
+<script>
+    function updateClock() {
+        const now = new Date();
+        
+        // Update Time
+        const timeStr = now.toLocaleTimeString();
+        document.getElementById('clock').innerHTML = timeStr;
+        
+        // Update Date
+        const dateStr = now.toLocaleDateString(undefined, { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' });
+        document.getElementById('date').innerHTML = dateStr;
+    }
+
+    setInterval(updateClock, 1000);
+    updateClock(); // Initial call
+</script>
+
+</body>
+</html>
